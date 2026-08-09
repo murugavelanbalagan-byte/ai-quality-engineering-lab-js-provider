@@ -1,0 +1,6 @@
+Test: standard user can log in
+Error: Timeout waiting for inventory page
+Recent change: application deployed 20 minutes before execution
+Environment: QA
+Retry: passed on first retry
+Trace: login returned 200; inventory request took 28.4 seconds
